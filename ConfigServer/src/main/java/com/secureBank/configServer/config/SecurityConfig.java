@@ -15,9 +15,7 @@ public class SecurityConfig {
 		http
 		.csrf(csrf -> csrf.disable())
 		.authorizeHttpRequests(request->
-		
 			request.anyRequest().authenticated()
-		
 				)
 		.httpBasic(Customizer.withDefaults());
 		
